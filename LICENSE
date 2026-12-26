@@ -1,0 +1,46 @@
+Sintoniza License
+
+Copyright (c) 2026 José Matoso (https://josematoso.com)
+
+Use and Redistribution. You may install, use and redistribute the software,
+which is provided in binary form only, (the "Software"), without modification,
+provided the following conditions are met:
+
+* Redistributions must include the above copyright notice, these terms of use
+  and the third party notices that come with the Software.
+* Selling requires a paid agreement. No fee may be charged for the Software or for
+  access to a copy of it, alone or as part of another product or service, without
+  a prior written agreement with the copyright holder, who may ask for payment.
+  To request one, use the contacts at https://josematoso.com.
+* The name of the copyright holder may not be used to endorse or promote other
+  products without specific prior written permission.
+* No modification or alteration of the Software is permitted. Changing its
+  settings, and installing updates published by the copyright holder, are not
+  modifications.
+
+No other licenses. Except as provided in the preceding section, the copyright
+holder grants no licenses or other rights by implication, estoppel or otherwise
+to patents, copyrights, trademarks or other intellectual property rights.
+
+Third party software. The Software includes files of third parties, listed in
+"Web-components-licenses.txt" and in the folders "ThirdPartyLicenses" and
+"_internal". Their own license terms solely govern your use of those files.
+Nothing in this license limits the rights that those terms give you, including
+the right to modify or replace those files and to reverse engineer the Software
+to debug such changes.
+
+DISCLAIMER. THIS SOFTWARE IS PROVIDED "AS IS" AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT ARE
+DISCLAIMED.
+
+LIMITATION OF LIABILITY. IN NO EVENT WILL THE COPYRIGHT HOLDER BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Termination. Your right to use the Software is terminated in the event of your
+breach of this license.
