@@ -20,7 +20,7 @@ O Sintoniza instalado procura uma versão nova no GitHub um minuto depois de abr
 
 ### Publicidade
 
-Os instaladores publicados podem mostrar um link marcado "Publicidade".
+Os instaladores publicados podem mostrar links marcados "Publicidade", por baixo do leitor e na lista de canais.
 
 - Antes de abrires o link, nenhuma rede de publicidade é contactada e nenhum código ou cookie dela é carregado no Sintoniza.
 - Na primeira vez, o Sintoniza explica o que acontece e só abre o link se confirmares. O dispositivo guarda que já viste essa explicação.
@@ -50,7 +50,7 @@ Installed copies of Sintoniza look for a new version on GitHub one minute after 
 
 ### Advertising
 
-The published installers may show one link marked "Advertising".
+The published installers may show links marked "Advertising", below the player and in the channel list.
 
 - Before you open the link, no advertising network is contacted and none of their code or cookies is loaded in Sintoniza.
 - The first time, Sintoniza explains what happens and opens the link only if you confirm. The device remembers that you have seen the explanation.
