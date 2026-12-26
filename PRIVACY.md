@@ -16,6 +16,8 @@ Os canais, favoritos, histórico, posições, definições e o PIN (guardado ape
 
 O Sintoniza liga-se aos endereços das listas, canais, logótipos e guias que usas. Também se liga ao GitHub, se procurares listas lá, e ao Hugging Face, para descarregar o modelo da pesquisa por contexto, se a ativares. Esses serviços recebem o teu endereço IP, como em qualquer ligação.
 
+O Sintoniza instalado procura uma versão nova no GitHub um minuto depois de abrir e, a seguir, a cada 12 horas, e descarrega-a se existir. O GitHub recebe o teu endereço IP e o nome "Sintoniza", mas nenhum dado da tua biblioteca. Para desligar esta procura, usa **Definições > Sistema > Atualizar automaticamente**.
+
 ### Publicidade
 
 Os instaladores publicados podem mostrar um link marcado "Publicidade".
@@ -43,6 +45,8 @@ Channels, favorites, history, positions, settings and the PIN (stored only as a 
 ### Internet connections
 
 Sintoniza connects to the addresses of the playlists, channels, logos and guides you use. It also connects to GitHub, if you search for playlists there, and to Hugging Face, to download the context search model, if you turn that search on. Those services receive your IP address, as with any connection.
+
+Installed copies of Sintoniza look for a new version on GitHub one minute after opening and then every 12 hours, and download it if there is one. GitHub receives your IP address and the name "Sintoniza", but no data from your library. To turn this off, use **Settings > System > Update automatically**.
 
 ### Advertising
 

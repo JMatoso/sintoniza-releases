@@ -85,9 +85,23 @@ Sintoniza stays on when you close its window, so that phones keep their connecti
 
 If you forget the PIN, use **Sintoniza - Redefinir PIN** in the Windows Start menu, or run `sintoniza --reset-pin` on Linux.
 
+### Start with the computer on Linux
+
+Turn on **Settings > System > Start with the computer**. On a computer without a screen, use the terminal:
+
+```bash
+sintoniza --install-service   # Start now and with the computer
+sintoniza --reset-pin         # Set the PIN
+sintoniza --remove-service    # Stop starting with the computer
+```
+
+Add `--wifi` to the first command to allow access from phones.
+
 ## Update
 
-Download the newer version and install it over the old one. For the `.tar.gz` file, quit Sintoniza and replace the `Sintoniza` folder. Your library, PIN and settings are kept, because they are stored in the `.sintoniza` folder of your home folder.
+Sintoniza updates itself. It looks for a new version when it starts and every 12 hours, and changes to it when you are not using it. Your library, PIN and settings are kept. Phones and other devices have to enter the PIN again.
+
+To turn this off, use **Settings > System > Update automatically**. You can then update by installing the newer version over the old one. For the `.tar.gz` file, quit Sintoniza and replace the `Sintoniza` folder.
 
 ## Privacy
 
