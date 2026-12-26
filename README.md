@@ -100,3 +100,7 @@ Your library stays on your computer. The published installers may show one link 
 ## Your responsibility
 
 Sintoniza does not supply channels, films or subscriptions. Use only sources that you are authorized to access.
+
+## License
+
+Sintoniza is free to install, use and redistribute, but not to modify. Selling copies requires a paid agreement with the [copyright holder](https://josematoso.com). The source code is not published. See the [LICENSE](LICENSE) file. Bundled third-party parts keep their own licences, which come with every installer.
