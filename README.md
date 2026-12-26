@@ -105,7 +105,7 @@ To turn this off, use **Settings > System > Update automatically**. You can then
 
 ## Privacy
 
-Your library stays on your computer. The published installers may show one link marked "Advertising", which contacts an advertising network only if you open it. Read the [privacy policy](PRIVACY.md), in Portuguese and English.
+Your library stays on your computer. The published installers may show links marked "Advertising", which contact an advertising network only if you open them. Read the [privacy policy](PRIVACY.md), in Portuguese and English.
 
 ## Help
 
